@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+keys.local.json
+secreti_backup/
+demo_fixture_repo/
+demo_bare_remote.git/
+tests/
+.env
